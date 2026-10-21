@@ -2,15 +2,73 @@
   "slug": "stonesaga",
   "title": "Stonesaga Campaign Journal",
   "summary": "A shared campaign journal for the Stonesaga board game — crafting discoveries, behemoths, challenges, culture, and cave-wall art.",
-  "description": "A table-friendly companion for the Stonesaga board game.\n\n- **Crafting** — records discovered recipes and dead-end codes, and explores material combinations from token pip data, automatically inferring interchangeable pairs that share the same edge pips.\n- **Journal** — tracks tribe culture, behemoths, the challenge record by epoch, looming challenges, investigations, and free notes.\n- **Cave wall** — a gallery of art drawn in the app with the six game-box pencil colours.\n- **One journal for the whole group** — shared via Google Drive sync with newest-wins merging, per-conflict review, and undo for deletions — or simple JSON export and import.\n\nWorks on phones and tablets with no server or build step.",
-  "origin": "I started this in June 2026 as a single-page crafting helper. Stonesaga's crafting codes come from the pips on two material tokens placed side by side, and keeping track of which combinations the group had tried, which were dead ends, and which were still unknown was hard to do in the paper campaign journal. Once the crafting side worked, I used that journal as a template and extended the app to cover more of it: culture, behemoths, challenges, and investigations. I also added the game's separate cave wall page as a canvas to draw on. Google Drive sync lets the whole table keep one shared record instead of passing a JSON file around.",
+  "tagline": "A shared record of what the tribe has discovered.",
+  "description": "A table-friendly companion for the Stonesaga board game. It keeps crafting discoveries, campaign records and cave-wall art together for the whole group.",
+  "features": [
+    {
+      "title": "Crafting",
+      "description": "Record discovered recipes and dead-end codes, explore combinations from token pip data, and infer interchangeable materials that share edge pips."
+    },
+    {
+      "title": "Campaign journal",
+      "description": "Track tribe culture, behemoths, challenges by epoch, looming challenges, investigations, codex entries and free-form notes."
+    },
+    {
+      "title": "Cave wall",
+      "description": "Draw pictographic records with a finger, stylus or Apple Pencil using colours based on the game's pencils."
+    },
+    {
+      "title": "One journal for the whole group",
+      "description": "Share the journal through Google Drive sync, review conflicts, undo deletions, or transfer it using JSON export and import."
+    },
+    {
+      "title": "Local-first storage",
+      "description": "The journal works as a static browser app. Its data remains in browser storage unless the group explicitly exports or synchronises it."
+    }
+  ],
+  "origin": {
+    "title": "A shared memory for the campaign.",
+    "body": "I started this as a single-page crafting helper. Stonesaga's crafting codes come from the pips on two material tokens placed side by side, and keeping track of which combinations the group had tried, which were dead ends, and which were still unknown was hard to do in the paper campaign journal. Once the crafting side worked, I used that journal as a template and extended the app to cover culture, behemoths, challenges and investigations. I also added the game's separate cave wall page as a canvas to draw on. Google Drive sync lets the whole table keep one shared record instead of passing a JSON file around. Our campaign is finished for now. There is more I could build, but the app works as it is."
+  },
   "repoUrl": "https://github.com/ShadowfootNZ/stonesaga",
   "appUrl": "https://apps.shadowfoot.com/stonesaga/",
   "deployDir": ".",
   "entryPoint": "index.html",
-  "thumbnailPath": "docs/thumbnail.webp",
-  "keyImagePath": "docs/Journal.webp",
-  "imagePaths": ["docs/Crafting 2.webp", "docs/Add material.webp", "docs/Record recipe.webp", "docs/Cave wall.webp"],
-  "tags": ["stonesaga", "campaign"],
+  "media": {
+    "thumbnail": {
+      "path": "docs/thumbnail.webp",
+      "alt": "The Stonesaga Campaign Journal interface"
+    },
+    "key": {
+      "path": "docs/Journal.webp",
+      "alt": "The campaign journal showing culture, behemoths, challenges and notes"
+    },
+    "screenshots": [
+      {
+        "path": "docs/Crafting 2.webp",
+        "alt": "The crafting workshop showing known, dead-end and unknown combinations",
+        "caption": "Explore crafting combinations"
+      },
+      {
+        "path": "docs/Add material.webp",
+        "alt": "The form for recording a material and its pip marks",
+        "caption": "Record discovered materials"
+      },
+      {
+        "path": "docs/Record recipe.webp",
+        "alt": "The form for recording a crafted item and its component materials",
+        "caption": "Keep recipes with their crafting codes"
+      },
+      {
+        "path": "docs/Cave wall.webp",
+        "alt": "A cave-wall drawing stored in the campaign journal",
+        "caption": "Draw the tribe's cave-wall record"
+      }
+    ]
+  },
+  "tags": [
+    "stonesaga",
+    "campaign"
+  ],
   "status": "stable"
 }
